@@ -1,0 +1,104 @@
+/* ===== Page Background ===== */
+body {
+  background: white;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Page Wrapper ===== */
+.skill-container {
+  padding: 60px 20px;
+}
+
+/* ===== Title ===== */
+.skill-title {
+  font-size: 60px;
+  font-weight: 700;
+  text-align: center;
+  color: #043a67;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ===== Timeline Wrapper ===== */
+.skill-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== Vertical Line ===== */
+.skill-timeline::before {
+  content: "";
+  position: absolute;
+  left: 35px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #7caed8, #0961a8);
+}
+
+/* ===== Timeline Item ===== */
+.skill-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* ===== Circle Icon ===== */
+.skill-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #7caed8, #0961a8);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  color: white;
+
+  z-index: 2;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ===== Skill Card (BLUE CARD NOW) ===== */
+.skill-content {
+  margin-left: 30px;
+  flex: 1;
+
+  background: linear-gradient(135deg, #7caed8, #0961a8);
+  color: white;
+
+  padding: 25px 30px;
+  border-radius: 15px;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+
+  transition: 0.3s ease;
+}
+
+/* Hover Card */
+.skill-content:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* ===== Skill Heading ===== */
+.skill-heading {
+  font-size: 26px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: white;
+}
+
+/* ===== Skill Text ===== */
+.skill-text {
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+}
